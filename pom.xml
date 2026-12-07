@@ -26,6 +26,11 @@
             <artifactId>hutool-all</artifactId>
             <version>5.8.20</version>
         </dependency>
+        <dependency>
+            <groupId>io.netty</groupId>
+            <artifactId>netty-all</artifactId>
+            <version>4.1.141.Final</version>
+        </dependency>
     </dependencies>
     <profiles>
         <profile>
