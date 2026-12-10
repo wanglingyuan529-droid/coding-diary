@@ -1,4 +1,4 @@
-package stringdemo;
+package strings;
 
 public class StringDemo11 {
     static void main() {

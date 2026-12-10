@@ -1,4 +1,4 @@
-package luogutest;
+package luogu;
 
 import java.util.Scanner;
 

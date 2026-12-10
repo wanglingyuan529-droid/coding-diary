@@ -1,4 +1,4 @@
-package stringdemo;
+package strings;
 
 import java.util.Random;
 import java.util.Scanner;

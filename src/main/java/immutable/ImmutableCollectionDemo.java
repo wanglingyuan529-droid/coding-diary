@@ -1,4 +1,4 @@
-package immutabledemo;
+package immutable;
 
 import java.util.ArrayList;
 import java.util.Collections;
